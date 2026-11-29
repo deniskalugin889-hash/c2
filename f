@@ -1,7 +1,7 @@
 mkdir -p app tests .github/workflows
 
 def add(a, b):
-    return a - b  # БАГ: должно быть a + b
+    return a + b  # БАГ: должно быть a + b
 
 from app.calculator import add
 
